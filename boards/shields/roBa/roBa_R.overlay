@@ -1,6 +1,4 @@
 #include "roBa.dtsi"
-#include <input/processors.dtsi>
-#include <dt-bindings/zmk/input_transform.h>
 
 &default_transform {
     col-offset = <6>;
@@ -9,26 +7,18 @@
 &kscan0 {
         col-gpios
             = <&xiao_d 10 GPIO_ACTIVE_HIGH>
-            , <&xiao_d 9 GPIO_ACTIVE_HIGH> 
-            , <&xiao_d 8 GPIO_ACTIVE_HIGH> 
-            , <&xiao_d 7 GPIO_ACTIVE_HIGH> 
+            , <&xiao_d 9 GPIO_ACTIVE_HIGH>
+            , <&xiao_d 8 GPIO_ACTIVE_HIGH>
+            , <&xiao_d 7 GPIO_ACTIVE_HIGH>
             , <&gpio0 10 GPIO_ACTIVE_HIGH>
             ;
 };
 
 / {
-    trackball_listener: trackball_listener {
+    trackball_listener {
+        status = "okay";
         compatible = "zmk,input-listener";
         device = <&trackball>;
-
-        /* カーソル速度：まずは少し速め */
-        input-processors = <&zip_xy_scaler 3 4>;
-
-        /* SCROLLレイヤー(5)の間だけスクロール変換 */
-        scroller {
-            layers = <5>;
-            input-processors = <&zip_xy_to_scroll_mapper>;
-        };
     };
 };
 
@@ -61,19 +51,11 @@
     pinctrl-names = "default", "sleep";
     cs-gpios = <&gpio0 9 GPIO_ACTIVE_LOW>;
 
-trackball: trackball@0 {
-    status = "okay";
-    compatible = "pixart,pmw3610";
-    reg = <0>;
-    spi-max-frequency = <2000000>;
-
-    motion-gpios = <&gpio0 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-
-    zephyr,axis-x = <INPUT_REL_Y>;
-    zephyr,axis-y = <INPUT_REL_X>;
-
-    invert-y;
+    trackball: trackball@0 {
+        status = "okay";
+        compatible = "pixart,pmw3610";
+        reg = <0>;
+        spi-max-frequency = <2000000>;
+        irq-gpios = <&gpio0 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+    };
 };
-};
-
-
