@@ -123,7 +123,7 @@
 
         ARROW1 {
             bindings = <
-&kp LS(LG(LEFT_ARROW))  &kp LS(LEFT_ARROW)  &kp UP_ARROW    &kp LS(RIGHT_ARROW)  &kp LS(LG(RIGHT_ARROW))                                           &kp RG(UP_ARROW)    &kp RS(LEFT_ARROW)    &kp UP_ARROW    &kp RS(RIGHT_ARROW)    &kp DELETE
+&kp LS(LG(LEFT_ARROW))  &kp LS(LEFT_ARROW)  &kp UP_ARROW    &kp LS(RIGHT_ARROW)  &kp LS(LG(RIGHT_ARROW))                                           &kp RG(UP_ARROW)    &kp RS(LEFT_ARROW)    &kp UP_ARROW    &kp RS(RIGHT_ARROW)    &kp BACKSPACE
 &kp LS(LG(UP_ARROW))    &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW      &kp LS(UP_ARROW)         &kt LG(EQUAL)             &kp RG(EQUAL)  &kp RG(LEFT_ARROW)  &kp LEFT_ARROW        &kp DOWN_ARROW  &kp RIGHT_ARROW        &kp RG(RIGHT_ARROW)
 &kp LG(DOWN_ARROW)      &kp LS(LC(TAB))     &kp LG(T)       &kp LC(TAB)          &kp LS(DOWN_ARROW)       &kp LG(MINUS)             &kp RG(MINUS)  &kp END             &kp RG(LEFT_BRACKET)  &kp RG(R)       &kt RG(RIGHT_BRACKET)  &trans
 &kp CAPSLOCK            &trans              &trans          &trans               &trans                   &kp RS(RG(NUMBER_4))      &kp PAGE_UP    &kp PAGE_DOWN                                                                    &trans
