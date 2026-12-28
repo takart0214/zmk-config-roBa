@@ -132,10 +132,10 @@
 
         NUMBER2 {
             bindings = <
-&kp NUMBER_1      &mt LEFT_SHIFT NUMBER_2  &kp NUMBER_3            &kp NUMBER_4                &lt 6 N5                                                                             &kp NUMBER_6         &kp N7         &kp N8         &mt RIGHT_SHIFT N9  &kp N0
-&kp LC(LA(U))     &kp LA(LC(I))            &kp LA(LC(UP_ARROW))    &kp LA(LC(LEFT_ARROW))      &kp LA(LC(RIGHT_ARROW))      &kp LG(C_BRIGHTNESS_INC)      &kp RG(C_BRIGHTNESS_INC)  &kp RC(RA(ENTER))    &kp RA(RC(E))  &kp RA(RC(R))  &kp RA(RC(L))       &trans
-&kp LA(LC(J))     &kp LA(LC(K))            &kp LA(LC(DOWN_ARROW))  &kp LA(LC(LG(LEFT_ARROW)))  &kp LA(LC(LG(RIGHT_ARROW)))  &kp LG(C_BRI_DEC)             &kp RG(C_BRI_DEC)         &kp RA(RC(DELETE))   &kp RA(RC(D))  &kp RA(RC(F))  &kp RA(RC(G))       &trans
-&kp LC(UP_ARROW)  &kp LC(DOWN_ARROW)       &kp F16                 &trans                      &kp LA(LG(D))                &kp LG(LA(M))                 &kp RC(LEFT_ARROW)        &kp RC(RIGHT_ARROW)                                                    &trans
+&kp NUMBER_1      &mt LEFT_SHIFT NUMBER_2  &kp NUMBER_3            &kp NUMBER_4                &lt 6 N5                                                                     &kp NUMBER_6         &kp N7         &kp N8         &mt RIGHT_SHIFT N9  &kp N0
+&kp LC(LA(U))     &kp LA(LC(I))            &kp LA(LC(UP_ARROW))    &kp LA(LC(LEFT_ARROW))      &kp LA(LC(RIGHT_ARROW))      &kp C_BRIGHTNESS_INC      &kp C_BRIGHTNESS_INC  &kp RC(RA(ENTER))    &kp RA(RC(E))  &kp RA(RC(R))  &kp RA(RC(L))       &trans
+&kp LA(LC(J))     &kp LA(LC(K))            &kp LA(LC(DOWN_ARROW))  &kp LA(LC(LG(LEFT_ARROW)))  &kp LA(LC(LG(RIGHT_ARROW)))  &kp C_BRI_DEC             &kp C_BRI_DEC         &kp RA(RC(DELETE))   &kp RA(RC(D))  &kp RA(RC(F))  &kp RA(RC(G))       &trans
+&kp LC(UP_ARROW)  &kp LC(DOWN_ARROW)       &kp F16                 &trans                      &kp LA(LG(D))                &kp LG(LA(M))             &kp RC(LEFT_ARROW)    &kp RC(RIGHT_ARROW)                                                    &trans
             >;
         };
 
