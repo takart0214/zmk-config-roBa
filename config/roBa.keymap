@@ -74,9 +74,11 @@
 
         // L + Single Quote = Double Quote
 
-        double_quotation {
-            bindings = <&kp DOUBLE_QUOTES>;
+        enter {
+            bindings = <&kp ENTER>;
             key-positions = <20 21>;
+            timeout-ms = <40>;
+            layers = <0>;
         };
 
         // C + V = Equal
