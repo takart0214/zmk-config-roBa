@@ -82,7 +82,7 @@
             key-positions = <12 13>;
         };
 
-        // L + Single Quote = Double Quote
+        // L + Enter = Enter
 
         enter {
             bindings = <&kp ENTER>;
@@ -91,7 +91,7 @@
             layers = <0>;
         };
 
-        // C + V = Equal
+        // K + L = Scroll
 
         Como_scroll {
             bindings = <&mo 5>;
